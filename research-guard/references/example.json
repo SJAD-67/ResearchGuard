@@ -1,0 +1,46 @@
+{
+  "直接重划": [
+    [
+      "AAAAAB",
+      "AAAABB",
+      "AABBBC",
+      "ABBBCC",
+      "BBCCCC",
+      "BCCCCC"
+    ],
+    [
+      "AAAAAB",
+      "AAAABB",
+      "AAABBC",
+      "BBBBCC",
+      "BBCCCC",
+      "BCCCCC"
+    ]
+  ],
+  "分两步并重命名": [
+    [
+      "AAAAAB",
+      "AAAABB",
+      "AABBBC",
+      "ABBBCC",
+      "BBCCCC",
+      "BCCCCC"
+    ],
+    [
+      "AAAABB",
+      "AAAABB",
+      "AAABBC",
+      "ABBBCC",
+      "BBCCCC",
+      "BCCCCC"
+    ],
+    [
+      "BBBBBC",
+      "BBBBCC",
+      "BBBCCA",
+      "CCCCAA",
+      "CCAAAA",
+      "CAAAAA"
+    ]
+  ]
+}

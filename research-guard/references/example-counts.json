@@ -1,0 +1,22 @@
+{
+  "groups": [
+    {
+      "name": "异常退出后恢复",
+      "total": 1200,
+      "hits": 0,
+      "failures": 0
+    },
+    {
+      "name": "空输入",
+      "total": 800,
+      "hits": 0,
+      "failures": 0
+    },
+    {
+      "name": "普通输入",
+      "total": 20,
+      "hits": 5,
+      "failures": 0
+    }
+  ]
+}

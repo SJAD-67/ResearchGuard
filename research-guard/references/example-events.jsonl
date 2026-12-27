@@ -1,0 +1,4 @@
+{"type":"assistant/message","data":{"turn":1,"message":{"role":"assistant","content":[{"type":"text","text":"[Called tool demo with {}]"}]}}}
+{"type":"tool/call","data":{"turn":2,"callId":"example-A","name":"read"}}
+{"type":"tool/result","data":{"turn":2,"message":{"role":"tool","toolCallId":"example-A","content":[]}}}
+{"type":"tool/call","data":{"turn":3,"callId":"example-B","name":"read"}}
