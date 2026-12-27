@@ -1,4 +1,4 @@
 interface:
-  display_name: "ResearchGuard · 研究核验"
-  short_description: "检查研究假设、数学证明、工具执行记录和实验覆盖，标明结论能支持到哪一步"
-  default_prompt: "请用 $research-guard 核查我的研究结论，区分已验证、存在反例和证据不足，并指出最小补证步骤。"
+  display_name: "ResearchGuard · 科研证据核验"
+  short_description: "核对研究方案、文献引用和分析结果，指出结论的证据缺口与验证方法"
+  default_prompt: "请用 $research-guard 核对这份材料中的主要结论，列出依据、可保留的表述和最值得补做的一项验证。"
